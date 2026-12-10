@@ -1,0 +1,134 @@
+schema: hugoblox/author/v1
+slug: me
+is_owner: true
+name:
+  display: Kwanwoo Kim
+  given: Kwanwoo
+  family: Kim
+  alternate: ''
+  pronunciation: ''
+  pronouns: ''
+role: M.S. Student in Mechanical Engineering
+bio: |
+  Hi, I’m Kwanwoo — a driven and curious individual with a deep passion for
+  discovery, problem-solving, and hands-on research. I am particularly
+  fascinated by **emergent and collective behavior**, as well as
+  **bioinspired engineering** that draws from nature to solve complex
+  challenges.
+
+  Currently, I am pursuing my M.S. in Mechanical Engineering at Seoul National
+  University, working in the
+  [Microfluids & Soft Matter Laboratory](http://fluids.snu.ac.kr) under the
+  supervision of **Prof. Ho-Young Kim**.
+
+affiliations:
+  - name: Seoul National University
+    url: https://www.snu.ac.kr/
+  - name: Microfluids & Soft Matter Laboratory
+    url: http://fluids.snu.ac.kr
+
+links:
+  - icon: at-symbol
+    url: mailto:kwanwoo3496@snu.ac.kr
+    label: E-mail Me
+  - icon: brands/github
+    url: https://github.com/kwanwoo-kim
+    label: GitHub
+
+interests:
+  - Soft Robotics
+  - Soft Matter
+  - Emergent & Collective Behavior
+  - Fluid Dynamics
+
+education:
+  - degree: M.S. in Mechanical Engineering
+    institution: Seoul National University
+    year: 2024 – Present
+    start: 2024-08-01
+  - degree: B.S. in Mechanical Engineering
+    institution: Seoul National University
+    year: 2018 – 2024
+    start: 2018-09-01
+    end: 2024-08-31
+
+experience:
+  - role: Full-time Researcher
+    org: Microfluids and Soft Matter Lab, Seoul National University
+    start: 2024-02-01
+    summary: Advisor — Prof. Ho-Young Kim
+  - role: Undergraduate Research Intern
+    org: Human Generalization Laboratory, KAIST
+    start: 2023-06-01
+    end: 2024-02-29
+    summary: Advisor — Prof. Beomjune Kim
+  - role: Undergraduate Research Intern
+    org: Energy & Environmental Flow Laboratory, Seoul National University
+    start: 2022-06-01
+    end: 2022-11-30
+    summary: Advisor — Prof. Wontae Hwang
+  - role: Army Interpreter
+    org: United States Forces, Camp Humphreys
+    start: 2019-08-01
+    end: 2021-03-31
+
+skills:
+  - name: Electromechanical Design
+    items:
+      - label: SolidWorks / Fusion 360
+        icon: hero/wrench-screwdriver
+      - label: Rapid prototyping (3D print, laser cut)
+        icon: hero/cube
+      - label: Actuators & drivers, basic electronics (Arduino / Teensy)
+        icon: hero/bolt
+  - name: Microfabrication & Soft Materials
+    items:
+      - label: Spin coating, UV curing, micromolding (PDMS), injection mold
+        icon: hero/beaker
+      - label: Pneumatic actuator control
+        icon: hero/adjustments-horizontal
+      - label: Basic photolithography, hydrogel / LCE synthesis
+        icon: hero/sparkles
+  - name: Controls & Perception
+    items:
+      - label: PID tuning, system identification
+        icon: hero/cpu-chip
+      - label: Vision-based multi-agent tracking (AprilTag / OpenCV)
+        icon: hero/eye
+      - label: Experiment automation
+        icon: hero/cog-6-tooth
+  - name: Programming & Simulation
+    items:
+      - label: MATLAB; Python; C/C++ (embedded)
+        icon: hero/code-bracket
+      - label: FEA (ABAQUS)
+        icon: hero/chart-bar
+  - name: Languages
+    items:
+      - label: "🇰🇷 Korean"
+        description: Native
+      - label: "🇺🇸 English"
+        description: Native-level fluency
+      - label: "🇨🇳 Chinese"
+        description: Upper-intermediate / conversational
+
+awards:
+  - title: Fourth Prize
+    awarder: KSME-SEMES Open Innovation Challenge
+    date: "2025-01-01"
+    summary: Sequential soft bellows structure to mitigate stress concentration during wafer flattening.
+    icon: hero/trophy
+  - title: Silver Prize
+    awarder: KSME-LG Future Home Technology Competition
+    date: "2024-01-01"
+    summary: Suppressing frost on heat exchangers using macro-scale surface textures.
+    icon: hero/trophy
+  - title: Bronze Prize
+    awarder: K-Startup MakerStar Competition
+    date: "2023-01-01"
+    summary: DIY Protein Vending Machine.
+    icon: hero/trophy
+  - title: Finalist
+    awarder: IDC2022 RoboCON at Tsinghua University
+    date: "2022-01-01"
+    icon: hero/trophy

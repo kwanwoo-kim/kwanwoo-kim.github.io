@@ -1,0 +1,9 @@
+/* Let the research overview figure on the homepage use more of the page width. */
+#research .max-w-prose {
+  max-width: min(72rem, 100%);
+}
+#research img {
+  width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+}
