@@ -57,4 +57,4 @@ In emergency trauma care, uncontrolled bleeding remains a leading cause of preve
 
 ---
 
-For further inquiries on this topic, contact [kwanwoo3496@gmail.com](mailto:kwanwoo3496@gmail.com).
+For further inquiries on this topic, contact [kwanwook@andrew.cmu.edu](mailto:kwanwook@andrew.cmu.edu).

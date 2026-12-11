@@ -8,7 +8,7 @@ name:
   alternate: ''
   pronunciation: ''
   pronouns: ''
-role: Ph.D. Student in Mechanical Engineering
+role: Ph.D. Student
 bio: |
   Hi, I’m Kwanwoo. I’m interested in the physics of shape: how structures
   morph and move, in nature and in everyday life, and how we can put that to
@@ -48,8 +48,10 @@ links:
     label: LinkedIn
 
 interests:
-  - Multistable Metamaterials
-  - Shape Morphing & Kirigami
+  - Nonlinear Mechanics
+  - Metamaterials
+  - Physics-Informed ML
+  - Shape Morphing
   - Soft Robotics
   - Collective Intelligence
   - Emergent Behavior
@@ -64,7 +66,7 @@ education:
     year: 2024 – 2026
     start: 2024-08-01
     end: 2026-08-31
-  - degree: B.S. in Mechanical Engineering
+  - degree: B.S. in Mechanical and Aerospace Engineering
     institution: Seoul National University
     year: 2018 – 2024
     start: 2018-09-01

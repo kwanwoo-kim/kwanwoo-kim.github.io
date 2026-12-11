@@ -46,4 +46,4 @@ The motivation for this research arises from the limitations of current packagin
 
 ---
 
-For further inquiries on this topic, contact [kwanwoo3496@gmail.com](mailto:kwanwoo3496@gmail.com) or [hyk@snu.ac.kr](mailto:hyk@snu.ac.kr).
+For further inquiries on this topic, contact [kwanwook@andrew.cmu.edu](mailto:kwanwook@andrew.cmu.edu) or [hyk@snu.ac.kr](mailto:hyk@snu.ac.kr).
