@@ -26,6 +26,9 @@ cascade:
       path: /slides/**
       kind: page
     outputs: [HTML, present]
+  # Hide the social share buttons (X, Facebook, WhatsApp, ...) at the bottom of every page.
+  - params:
+      share: false
 
 ############################
 ## ADVANCED

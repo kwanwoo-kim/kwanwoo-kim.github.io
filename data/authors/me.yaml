@@ -43,6 +43,9 @@ links:
   - icon: brands/github
     url: https://github.com/kwanwoo-kim
     label: GitHub
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/kwanwoo-kim0120/
+    label: LinkedIn
 
 interests:
   - Multistable Metamaterials
