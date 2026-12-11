@@ -63,4 +63,23 @@ sections:
           - projects
     design:
       view: date-title-summary
+
+  - block: contact-info
+    id: contact
+    content:
+      title: '📍 Contact'
+      visit_title: Office
+      connect_title: Get in Touch
+      address:
+        lines:
+          - Scaife Hall, 4805 Frew Street
+          - Carnegie Mellon University
+          - Pittsburgh, PA 15213
+      email: kwanwook@andrew.cmu.edu
+      map_url: https://www.google.com/maps/search/?api=1&query=Scaife+Hall,+Carnegie+Mellon+University,+Pittsburgh,+PA
+      map_embed: >-
+        <iframe src="https://maps.google.com/maps?q=Scaife%20Hall%2C%20Carnegie%20Mellon%20University%2C%20Pittsburgh%2C%20PA&z=16&output=embed"
+        width="100%" height="420" style="border:0; display:block" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade" allowfullscreen
+        title="Map of Scaife Hall, Carnegie Mellon University"></iframe>
 ---

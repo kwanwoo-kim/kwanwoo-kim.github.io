@@ -43,6 +43,9 @@ links:
   - icon: brands/github
     url: https://github.com/kwanwoo-kim
     label: GitHub
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/kwanwoo-kim0120/
+    label: LinkedIn
 
 interests:
   - Multistable Metamaterials
@@ -111,7 +114,7 @@ experience:
 skills:
   - name: Design & Prototyping
     items:
-      - label: SolidWorks / Fusion 360 / OpenSCAD
+      - label: SolidWorks / Fusion 360 / AutoCAD
         icon: hero/wrench-screwdriver
       - label: Rapid prototyping (3D print, laser cut)
         icon: hero/cube
@@ -159,7 +162,7 @@ skills:
         description: Basic
 
 awards:
-  - title: Fourth Prize
+  - title: Honorable Mention (Finalist)
     awarder: KSME-SEMES Open Innovation Challenge
     date: "2025-01-01"
     summary: Sequential soft bellows structure to mitigate stress concentration during wafer flattening.
