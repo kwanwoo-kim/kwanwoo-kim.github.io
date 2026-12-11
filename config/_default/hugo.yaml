@@ -26,9 +26,11 @@ cascade:
       path: /slides/**
       kind: page
     outputs: [HTML, present]
-  # Hide the social share buttons (X, Facebook, WhatsApp, ...) at the bottom of every page.
+  # On every page except the homepage, hide the social share buttons (X, Facebook,
+  # WhatsApp, ...) and the "about me" author card at the bottom.
   - params:
       share: false
+      profile: false
 
 ############################
 ## ADVANCED
