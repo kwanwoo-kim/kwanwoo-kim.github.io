@@ -10,7 +10,7 @@ It is published to https://kwanwoo-kim.github.io by GitHub Actions on every push
 | --- | --- |
 | Name, role, bio, links, education, experience, skills, awards | `data/authors/me.yaml` |
 | Profile photo | `assets/media/authors/me.jpg` (replace the file, keep the name) |
-| Homepage sections (order, titles, research overview text) | `content/_index.md` |
+| Homepage sections (order, titles, Conferences & Press list, contact) | `content/_index.md` |
 | Publications (one folder each) | `content/publications/<name>/index.md` |
 | Projects (one folder each, with its images and clips) | `content/projects/<name>/index.md` |
 | Experience page layout | `content/experience.md` |
