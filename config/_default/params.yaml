@@ -21,7 +21,7 @@ hugoblox:
     # Short tagline displayed on your site
     tagline: ""
     # Site meta description for search engines and social sharing
-    description: "Kwanwoo Kim — Ph.D. candidate in Mechanical Engineering at Carnegie Mellon University. Multistable metamaterials, shape morphing, soft robotics, and collective intelligence."
+    description: "Kwanwoo Kim — Ph.D. student in Mechanical Engineering at Carnegie Mellon University. Multistable metamaterials, shape morphing, soft robotics, and collective intelligence."
     # Social accounts (used for meta tags like Twitter Cards)
     social:
       twitter: "" # Twitter/X handle for Twitter Cards (without @)
