@@ -8,7 +8,8 @@ links:
   - type: slides
     url: https://docs.google.com/presentation/d/1PGe0pA2634LfT0P-clWsXJXOqauo0gJ-/edit?usp=sharing&ouid=116003110815772940634&rtpof=true&sd=true
 awards:
-  - name: Fourth Prize
+  - name: Honorable Mention (Finalist)
+    level: honorable_mention
     issuer: KSME-SEMES Open Innovation Challenge
     date: "2025"
 tags:
