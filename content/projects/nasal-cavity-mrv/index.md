@@ -60,4 +60,4 @@ The motivation for this study arises from the critical role of the nasal cavity 
 
 ---
 
-For further inquiries on this topic, contact [kwanwoo3496@gmail.com](mailto:kwanwoo3496@gmail.com) or [wth@snu.ac.kr](mailto:wth@snu.ac.kr).
+For further inquiries on this topic, contact [kwanwook@andrew.cmu.edu](mailto:kwanwook@andrew.cmu.edu) or [wth@snu.ac.kr](mailto:wth@snu.ac.kr).

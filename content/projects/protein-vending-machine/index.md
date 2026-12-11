@@ -67,4 +67,4 @@ The motivation for developing a customized protein vending machine arises from t
 
 ---
 
-For further inquiries on this topic, contact [kwanwoo3496@gmail.com](mailto:kwanwoo3496@gmail.com).
+For further inquiries on this topic, contact [kwanwook@andrew.cmu.edu](mailto:kwanwook@andrew.cmu.edu).
