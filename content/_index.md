@@ -35,8 +35,8 @@ sections:
     content:
       title: '🔬 Research Overview'
       subtitle: ''
-      text: |-
-        ![Research overview and skills](research-overview.jpg)
+      # Write your research overview here (Markdown). The "Research" menu link points to this section.
+      text: ''
     design:
       columns: '1'
 

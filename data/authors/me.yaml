@@ -8,44 +8,59 @@ name:
   alternate: ''
   pronunciation: ''
   pronouns: ''
-role: M.S. Student in Mechanical Engineering
+role: Ph.D. Candidate in Mechanical Engineering
 bio: |
-  Hi, I’m Kwanwoo — a driven and curious individual with a deep passion for
-  discovery, problem-solving, and hands-on research. I am particularly
-  fascinated by **emergent and collective behavior**, as well as
-  **bioinspired engineering** that draws from nature to solve complex
-  challenges.
+  Hi, I’m Kwanwoo. I’m interested in the physics of shape: how structures
+  morph and move, in nature and in everyday life, and how we can put that to
+  use. I look for the rules behind nonlinear shape behavior, using everything
+  from laboratory experiments to machine learning, and build computational
+  models to simulate it. Ultimately, I want to understand how these behaviors
+  can scale up, and to explore how their vast combinatorial space can give
+  rise to emergent behaviors we have never seen before.
 
-  Currently, I am pursuing my M.S. in Mechanical Engineering at Seoul National
-  University, working in the
-  [Microfluids & Soft Matter Laboratory](http://fluids.snu.ac.kr) under the
-  supervision of **Prof. Ho-Young Kim**.
+  More broadly, I’m interested in collective intelligence in soft materials,
+  soft robotics, and metamaterials: systems where intelligent behavior comes
+  from the material and its structure, not from a central controller.
+
+  Currently, I am a Ph.D. candidate in Mechanical Engineering at Carnegie
+  Mellon University, advised by [Trevor Jones](https://trevorjjones.com) and
+  [Liwei Wang](https://cphilab.com/). I work on multistable metamaterials that
+  combine beam mechanics with kirigami-based shape transformation. Before CMU,
+  I earned my B.S. and M.S. at Seoul National University under
+  [Ho-Young Kim](http://fluids.snu.ac.kr), where I studied the collective
+  intelligence of shape-mediated active matter.
 
 affiliations:
-  - name: Seoul National University
-    url: https://www.snu.ac.kr/
-  - name: Microfluids & Soft Matter Laboratory
-    url: http://fluids.snu.ac.kr
+  - name: Carnegie Mellon University
+    url: https://www.cmu.edu/
+  - name: Mechanical Engineering
+    url: https://www.meche.engineering.cmu.edu/
 
 links:
   - icon: at-symbol
-    url: mailto:kwanwoo3496@snu.ac.kr
+    url: mailto:kwanwook@andrew.cmu.edu
     label: E-mail Me
   - icon: brands/github
     url: https://github.com/kwanwoo-kim
     label: GitHub
 
 interests:
+  - Multistable Metamaterials
+  - Shape Morphing & Kirigami
   - Soft Robotics
-  - Soft Matter
-  - Emergent & Collective Behavior
-  - Fluid Dynamics
+  - Collective Intelligence
+  - Emergent Behavior
 
 education:
+  - degree: Ph.D. in Mechanical Engineering
+    institution: Carnegie Mellon University
+    year: 2026 – Present
+    start: 2026-08-01
   - degree: M.S. in Mechanical Engineering
     institution: Seoul National University
-    year: 2024 – Present
+    year: 2024 – 2026
     start: 2024-08-01
+    end: 2026-08-31
   - degree: B.S. in Mechanical Engineering
     institution: Seoul National University
     year: 2018 – 2024
@@ -53,9 +68,14 @@ education:
     end: 2024-08-31
 
 experience:
+  - role: Ph.D. Candidate
+    org: Mechanical Engineering, Carnegie Mellon University
+    start: 2026-08-01
+    summary: Advisors — Prof. Trevor Jones and Prof. Liwei Wang
   - role: Full-time Researcher
     org: Microfluids and Soft Matter Lab, Seoul National University
     start: 2024-02-01
+    end: 2026-08-31
     summary: Advisor — Prof. Ho-Young Kim
   - role: Undergraduate Research Intern
     org: Human Generalization Laboratory, KAIST

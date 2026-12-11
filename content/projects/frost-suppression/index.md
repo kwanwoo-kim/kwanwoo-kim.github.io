@@ -1,16 +1,63 @@
 ---
-title: Frost suppression on heat exchangers
+title: Bio-inspired anti-frost macrotexture for heat exchangers
 date: 2024-01-01
-summary: KSME-LG Future Home Technology Competition, Silver Prize (2024). Suppressing frost on heat exchangers using macro-scale surface textures.
+summary: A macro-scale approach to passive anti-frosting inspired by natural systems.
+image:
+  preview_only: true
 links:
   - type: video
     url: https://drive.google.com/file/d/126FW64Fkc47p72T5bFkuDzLYgWucxKRB/view?usp=sharing
   - type: slides
     url: https://docs.google.com/presentation/d/1IMlMi9Vkl-zFgxT_afwD_MwvmNi5df0N/edit?usp=sharing&ouid=116601936803054145960&rtpof=true&sd=true
     label: Slides (Korean)
+awards:
+  - name: Silver Prize
+    issuer: KSME-LG Future Home Technology Competition
+    date: "2024"
 tags:
   - Award
   - Heat transfer
+  - Bio-inspired engineering
+  - Fast prototyping
 ---
 
-**KSME-LG Future Home Technology Competition — Silver Prize (2024).** Suppressing frost on heat exchangers using macro-scale surface textures.
+*A macro-scale approach to passive anti-frosting inspired by natural systems.*
+
+**Year:** 2024 · **Related fields:** Bio-inspired engineering, Heat transfer, Fast prototyping
+
+## Overview
+
+{{< clip src="overview.mp4" alt="Anti-frost macrotexture overview" >}}
+
+## Funding
+
+- National Research Foundation of Korea (NRF)
+
+## My role
+
+- Fabrication of FFM
+- Experiment setup
+- Conduct experiments, analyze results
+
+## Credits
+
+- Juyeong Hong
+- Jisung Park
+- Ganguk Lee
+- Hosung Lee
+
+## Motivation
+
+Inspired by the recurring challenge of performance degradation in heat exchangers due to frost, our team sought a durable and scalable anti-frosting solution. We drew initial inspiration from a 2020 PNAS paper by Professor Kyoo-Chul (Kenneth) Park's group, which demonstrated how macro-scale surface textures on leaves naturally create "frost-free zones" in their valleys. This bio-inspired principle of using geometry to control condensation and evaporation offered a compelling alternative to existing micro/nanostructured surfaces that often suffer from low durability. Our project aimed to translate this natural phenomenon into an engineered solution: a heat exchanger with macro-scale surface patterns that mimic plant veins to passively suppress frost growth, enhance thermal efficiency, and offer a robust, scalable design for widespread application.
+
+## Gallery
+
+![Anti-frost macrotexture, slide 2](slide-2.png)
+
+{{< clip src="slide-3.mp4" alt="Anti-frost macrotexture, slide 3" >}}
+
+{{< clip src="slide-4.mp4" alt="Anti-frost macrotexture, slide 4" >}}
+
+---
+
+For further inquiries on this topic, contact [kwanwoo3496@gmail.com](mailto:kwanwoo3496@gmail.com).

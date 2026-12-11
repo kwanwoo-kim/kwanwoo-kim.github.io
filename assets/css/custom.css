@@ -1,8 +1,10 @@
-/* Let the research overview figure on the homepage use more of the page width. */
-#research .max-w-prose {
-  max-width: min(72rem, 100%);
+/* Looping project clips (layouts/_shortcodes/clip.html), sized like the theme's figures. */
+figure.clip {
+  margin: 1.5rem auto;
+  max-width: 760px;
 }
-#research img {
+figure.clip video {
+  display: block;
   width: 100%;
   height: auto;
   border-radius: 0.5rem;
