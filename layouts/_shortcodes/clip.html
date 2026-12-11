@@ -1,0 +1,21 @@
+{{/*
+  Looping, muted, autoplaying video: a lightweight replacement for an animated GIF.
+  The project animations from the old site were converted from GIF to MP4, which is about
+  a tenth of the size and plays the same way.
+
+  Usage (the file sits in the same folder as the page's index.md):
+    {{< clip src="overview.mp4" alt="What the clip shows" >}}
+*/}}
+{{- $src := .Get "src" -}}
+{{- $alt := .Get "alt" | default "" -}}
+{{- $video := .Page.Resources.Get $src -}}
+{{- if not $video -}}
+  {{- errorf "clip shortcode: %q not found next to %s" $src .Page.File.Path -}}
+{{- end -}}
+<figure class="clip">
+  <video src="{{ $video.RelPermalink }}" autoplay loop muted playsinline preload="metadata"
+    {{- with $alt }} aria-label="{{ . }}"{{ end }}></video>
+  {{- with .Get "caption" }}
+  <figcaption>{{ . | markdownify }}</figcaption>
+  {{- end }}
+</figure>
