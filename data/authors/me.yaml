@@ -68,55 +68,79 @@ education:
     end: 2024-08-31
 
 experience:
-  - role: Ph.D. Student
+  - role: Graduate Research Assistant
     org: Mechanical Engineering, Carnegie Mellon University
     start: 2026-08-01
-    summary: Advisors — Prof. Trevor Jones and Prof. Liwei Wang
-  - role: Full-time Researcher
+    summary: >-
+      Working on multistable metamaterials that combine beam mechanics with
+      kirigami-based shape transformation. Advisors — Prof. Trevor Jones and
+      Prof. Liwei Wang
+  - role: Graduate Research Assistant
     org: Microfluids and Soft Matter Lab, Seoul National University
     start: 2024-02-01
     end: 2026-08-31
-    summary: Advisor — Prof. Ho-Young Kim
+    summary: >-
+      Led research on the collective behavior of link-bots (published in
+      *Science Advances*) and designed soft valves that harness mechanical
+      instability, including an airtight check valve for a COSMAX-funded
+      project. Advisor — Prof. Ho-Young Kim
   - role: Undergraduate Research Intern
-    org: Human Generalization Laboratory, KAIST
-    start: 2023-06-01
-    end: 2024-02-29
-    summary: Advisor — Prof. Beomjune Kim
+    org: Humanoid Generalization Laboratory, KAIST
+    start: 2022-12-01
+    end: 2023-07-31
+    summary: >-
+      Contributed to the development of a highly back-drivable 6-DOF robotic
+      arm for delicate manipulation tasks. Advisor — Prof. Beomjoon Kim
   - role: Undergraduate Research Intern
     org: Energy & Environmental Flow Laboratory, Seoul National University
     start: 2022-06-01
     end: 2022-11-30
-    summary: Advisor — Prof. Wontae Hwang
+    summary: >-
+      Built the experimental setup and analyzed 4D MRV data of nasal airflow
+      before and after turbinoplasty (published in *Physics of Fluids*).
+      Advisor — Prof. Wontae Hwang
   - role: Army Interpreter
     org: United States Forces, Camp Humphreys
     start: 2019-08-01
     end: 2021-03-31
+    summary: >-
+      Served mandatory military service as a Korean–English interpreter for
+      the Commander of the Eighth Army NCO Academy, working with senior U.S.
+      Army NCOs and ROK Army officers.
 
 skills:
-  - name: Electromechanical Design
+  - name: Design & Prototyping
     items:
-      - label: SolidWorks / Fusion 360
+      - label: SolidWorks / Fusion 360 / OpenSCAD
         icon: hero/wrench-screwdriver
       - label: Rapid prototyping (3D print, laser cut)
         icon: hero/cube
-      - label: Actuators & drivers, basic electronics (Arduino / Teensy)
+      - label: Actuators & drivers, BLDC motor control (built from scratch)
         icon: hero/bolt
+      - label: Adobe Illustrator / Premiere Pro
+        icon: hero/paint-brush
   - name: Microfabrication & Soft Materials
     items:
-      - label: Spin coating, UV curing, micromolding (PDMS), injection mold
+      - label: Spin coating, UV curing, micromolding (PDMS), injection molding
         icon: hero/beaker
-      - label: Pneumatic actuator control
+      - label: Pneumatic circuit setup & actuator control
         icon: hero/adjustments-horizontal
-      - label: Basic photolithography, hydrogel / LCE synthesis
+      - label: Hydrogel / LCE synthesis
         icon: hero/sparkles
+  - name: Fluids
+    items:
+      - label: PIV (particle image velocimetry)
+        icon: hero/camera
+      - label: MRV (magnetic resonance velocimetry)
+        icon: hero/viewfinder-circle
+      - label: CFD (Ansys)
+        icon: hero/computer-desktop
   - name: Controls & Perception
     items:
       - label: PID tuning, system identification
         icon: hero/cpu-chip
-      - label: Vision-based multi-agent tracking (AprilTag / OpenCV)
+      - label: Vision-based multi-agent tracking (OpenCV)
         icon: hero/eye
-      - label: Experiment automation
-        icon: hero/cog-6-tooth
   - name: Programming & Simulation
     items:
       - label: MATLAB; Python; C/C++ (embedded)
@@ -131,6 +155,8 @@ skills:
         description: Native-level fluency
       - label: "🇨🇳 Chinese"
         description: Upper-intermediate / conversational
+      - label: "🇯🇵 Japanese"
+        description: Basic
 
 awards:
   - title: Fourth Prize
