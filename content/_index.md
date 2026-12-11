@@ -30,16 +30,6 @@ sections:
         size: medium # Options: small (150px), medium (200px, default), large (320px), xl (400px), xxl (500px)
         shape: circle # Options: circle (default), square, rounded
 
-  - block: markdown
-    id: research
-    content:
-      title: '🔬 Research Overview'
-      subtitle: ''
-      # Write your research overview here (Markdown). The "Research" menu link points to this section.
-      text: ''
-    design:
-      columns: '1'
-
   - block: collection
     id: papers
     content:
@@ -51,6 +41,24 @@ sections:
         exclude_featured: false
     design:
       view: citation
+
+  # Add a conference or press item by adding a line in the same format.
+  - block: markdown
+    id: conferences-press
+    content:
+      title: '🎤 Conferences & Press'
+      text: |-
+        ### Conferences
+
+        Kwanwoo Kim, Yeonsu Jung, Hojune Lee, Ho-Young Kim (2026). Collectobots: Emergent behavior from collectives of collectives. *FTN 2026*, poster.
+
+        ### Press
+
+        *Phys.org* (2025). [‘Link-bots’ can move, explore, cooperate without sensing or computation](https://phys.org/news/2025-06-link-bots-explore-cooperate.html).
+
+        *로봇신문 (Robot Newspaper)* (2025). [복잡한 제어 없이도 개미처럼 유기적으로 움직이는 입자 군집 개발](https://www.irobotnews.com/news/articleView.html?idxno=38547) (in Korean).
+    design:
+      columns: '1'
 
   - block: collection
     id: projects
