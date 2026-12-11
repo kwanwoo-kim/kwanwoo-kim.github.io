@@ -8,7 +8,7 @@ name:
   alternate: ''
   pronunciation: ''
   pronouns: ''
-role: Ph.D. Candidate in Mechanical Engineering
+role: Ph.D. Student in Mechanical Engineering
 bio: |
   Hi, I’m Kwanwoo. I’m interested in the physics of shape: how structures
   morph and move, in nature and in everyday life, and how we can put that to
@@ -22,7 +22,7 @@ bio: |
   soft robotics, and metamaterials: systems where intelligent behavior comes
   from the material and its structure, not from a central controller.
 
-  Currently, I am a Ph.D. candidate in Mechanical Engineering at Carnegie
+  Currently, I am a Ph.D. student in Mechanical Engineering at Carnegie
   Mellon University, advised by [Trevor Jones](https://trevorjjones.com) and
   [Liwei Wang](https://cphilab.com/). I work on multistable metamaterials that
   combine beam mechanics with kirigami-based shape transformation. Before CMU,
@@ -68,7 +68,7 @@ education:
     end: 2024-08-31
 
 experience:
-  - role: Ph.D. Candidate
+  - role: Ph.D. Student
     org: Mechanical Engineering, Carnegie Mellon University
     start: 2026-08-01
     summary: Advisors — Prof. Trevor Jones and Prof. Liwei Wang
