@@ -2,7 +2,7 @@
 title: Airtight Soft Valves
 date: 2024-01-01
 featured: true
-summary: Harnessing mechanical instability to create an airtight soft check valve for cosmetics containers. COSMAX Industry-Academia Joint Research Project (2024), project team leader.
+summary: "Led a COSMAX-funded industry project: built an air-ingress test rig and used FEA to design a snap-through check valve that outperformed existing cosmetic-container valves."
 image:
   preview_only: true
 tags:

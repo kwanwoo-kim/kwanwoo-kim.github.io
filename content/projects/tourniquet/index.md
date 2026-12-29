@@ -1,7 +1,7 @@
 ---
 title: Ultrafast buckle-driven tourniquet
 date: 2025-01-01
-summary: Overcoming the delays and difficulties of conventional bandages in emergency situations. Capstone project (2025) for a snap-through-buckling medical device for rapid, easy hemostasis.
+summary: "A snap-through-buckling tourniquet applied in under 5 seconds, versus minutes for conventional bandages, with better comfort and usability scores. Team lead."
 image:
   preview_only: true
 links:
@@ -49,11 +49,11 @@ In emergency trauma care, uncontrolled bleeding remains a leading cause of preve
 
 ## Gallery
 
-{{< clip src="slide-2.mp4" alt="Buckle-driven tourniquet, slide 2" >}}
+{{< clip src="slide-2.mp4" alt="Application time compared with conventional bandages" caption="Application time. Our tourniquet goes on in under 5 seconds, versus about 2–3 minutes on average for Israeli and compression bandages, and the gap widens for first-time users. It combines a snap band, gauze and a sodium-polyacrylate absorbent layer." >}}
 
-![Buckle-driven tourniquet, slide 3](slide-3.png)
+![Pressure and leakage test setup](slide-3.png "Pressure and leakage tests: three sensors measured the pressure each bandage applies (all exceeded the 4–8 kPa venous-occlusion level), and a pressurized-tube setup measured leakage.")
 
-{{< clip src="slide-4.mp4" alt="Buckle-driven tourniquet, slide 4" >}}
+{{< clip src="slide-4.mp4" alt="Leakage, comfort and usability results" caption="Leakage stops as soon as the tourniquet is applied, and user tests of comfort (CRS) and usability (SUS) favored our design over conventional bandages." >}}
 
 ---
 

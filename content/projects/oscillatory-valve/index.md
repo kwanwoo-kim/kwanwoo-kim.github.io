@@ -1,7 +1,7 @@
 ---
 title: Responsive Soft Oscillating Valve
 date: 2025-01-01
-summary: Utilizing the mechanical instability and hysteresis of soft valves for an interactive mechano-fluid system.
+summary: "A soft valve whose slit-patterned buckling shell switches between open, closed and oscillating flow using pressure and touch alone, with no electronics."
 image:
   preview_only: true
 links:

@@ -62,3 +62,6 @@ HUGO_SECURITY_EXEC_ALLOW='^((dart-)?sass|go|git|node|postcss|tailwindcss)$' hugo
 `layouts/_partials/functions/build_links.html` overrides one theme file to fix a crash
 ("assignment to entry in nil map") on pages that have `links`. Delete it once the Hugo Blox theme
 fixes this upstream.
+
+`layouts/_partials/views/card.html` overrides the theme's card view so reading time can be switched
+off (the theme turns `show_read_time: false` back into true). Delete it once that is fixed upstream.

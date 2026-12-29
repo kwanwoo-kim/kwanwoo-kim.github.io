@@ -13,5 +13,6 @@ sections:
         folders:
           - projects
     design:
-      view: date-title-summary
+      view: article-grid
+      columns: '3'
 ---

@@ -2,7 +2,7 @@
 title: Bio-inspired anti-frost macrotexture for heat exchangers
 date: 2024-01-01
 featured: true
-summary: A macro-scale approach to passive anti-frosting inspired by natural systems.
+summary: "Leaf-inspired macrotextures that passively cut frost coverage on heat-exchanger surfaces, in a design that can be mass-produced by pipe swaging."
 image:
   preview_only: true
 links:
@@ -53,11 +53,11 @@ Inspired by the recurring challenge of performance degradation in heat exchanger
 
 ## Gallery
 
-![Anti-frost macrotexture, slide 2](slide-2.png)
+![Background and design of the anti-frost macrotexture](slide-2.png "Background and design. Frost is suppressed along the concave veins of leaves; existing micro- and nanostructured coatings lack durability and scalability, so we designed frost-free macrotextures (FFM) in 1D, 2D and 3D.")
 
-{{< clip src="slide-3.mp4" alt="Anti-frost macrotexture, slide 3" >}}
+{{< clip src="slide-3.mp4" alt="Frost tests on textured heat-exchanger models" caption="Experiments: textured tubes made by pipe swaging and 3D-printed press molds, tested on a thermoelectric heat-exchanger model. Sharper peak–valley angles reduce frost coverage (24× speed)." >}}
 
-{{< clip src="slide-4.mp4" alt="Anti-frost macrotexture, slide 4" >}}
+{{< clip src="slide-4.mp4" alt="Fractal and 3D patterns and durability test" caption="Fractal and 3D-tessellated patterns compared with the basic macrotexture, and a durability test of the textured surface (24× speed)." >}}
 
 ---
 

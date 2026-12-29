@@ -1,7 +1,7 @@
 ---
 title: Biodegradable Toilet Seat Cover Dispenser
 date: 2022-01-01
-summary: A no-touch toilet system that opens the lid and deploys a biodegradable seat cover in under six seconds.
+summary: "A no-touch toilet that opens the lid and deploys a biodegradable seat cover in 5–6 seconds while using 51% less energy than existing systems."
 image:
   preview_only: true
 links:
@@ -42,9 +42,9 @@ Public restrooms are often perceived as unhygienic, a concern validated by studi
 
 ## Gallery
 
-![Toilet seat cover dispenser, slide 1](slide-1.png)
+![Motivation for the no-touch toilet](slide-1.png "Motivation: public toilets spread aerosols and bacteria, and existing solutions are slow, wasteful or energy-hungry. Our no-touch toilet targets 51% energy savings, biodegradable covers and 5–6 second operation.")
 
-{{< clip src="slide-2.mp4" alt="Toilet seat cover dispenser, slide 2" >}}
+{{< clip src="slide-2.mp4" alt="Prototype and business case" caption="The prototype (automatic lid opener, disposable seat cover and automatic flushing), an aerosol visualization, and the business case, including a hospital interview." >}}
 
 ---
 

@@ -20,6 +20,6 @@ tags:
   - Robotics
 featured: false
 
-projects: []
+projects: [link-bots]
 slides: ""
 ---

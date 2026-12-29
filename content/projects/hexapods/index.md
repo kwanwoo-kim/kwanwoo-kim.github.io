@@ -1,7 +1,7 @@
 ---
 title: "Hexapods: Freshman Year Mechatronics"
 date: 2021-01-01
-summary: "Freshman year mechatronics: build a robot that can walk over hurdles, throw a catapult, and go through a maze!"
+summary: "A six-legged robot driven by only three motors that walks over a hurdle, launches a catapult and navigates a maze. Freshman design course."
 image:
   preview_only: true
 tags:
@@ -40,7 +40,7 @@ With only three motors, we were given the task to walk over a hurdle, shoot a ca
 
 ## Gallery
 
-{{< clip src="slide-1.mp4" alt="Hexapod robot, course run" >}}
+{{< clip src="slide-1.mp4" alt="Hexapod design and build" caption="From sketch to robot: the hexapod linkage design and its build from wooden sticks, gears and a microcontroller board." >}}
 
 ---
 
