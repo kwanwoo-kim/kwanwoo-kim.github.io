@@ -1,6 +1,7 @@
 ---
 title: Collective behavior of Link-bots
 date: 2025-01-01
+featured: true
 summary: Investigating emergent functional dynamics in minimalist robotic collectives.
 image:
   preview_only: true

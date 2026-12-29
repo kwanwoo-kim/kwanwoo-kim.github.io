@@ -1,6 +1,7 @@
 ---
 title: Sequential morphing of soft bellows for wafer flattening
 date: 2025-01-01
+featured: true
 summary: A soft adaptive chuck to mitigate stress concentration in warped wafers.
 image:
   preview_only: true
@@ -13,12 +14,12 @@ awards:
     issuer: KSME-SEMES Open Innovation Challenge
     date: "2025"
 tags:
-  - Award
   - Soft structures
   - Soft robotics
   - Soft materials
   - Fast prototyping
   - Pneumatic systems
+  - Award
 ---
 
 *A novel approach to mitigating stress concentration and wafer breakage.*

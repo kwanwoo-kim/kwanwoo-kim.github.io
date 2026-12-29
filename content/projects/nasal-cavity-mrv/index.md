@@ -1,6 +1,7 @@
 ---
 title: Biofluids - MRV on Nasal Cavity
 date: 2023-01-01
+featured: true
 summary: Using the MRV technique to visualize flow in the nasal cavity before and after turbinoplasty.
 image:
   preview_only: true
