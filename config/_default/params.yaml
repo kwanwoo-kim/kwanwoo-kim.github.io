@@ -208,7 +208,7 @@ hugoblox:
     pirsch:
       site_id: ""
     clarity:
-      project_id: ""
+      project_id: "100io4an8lh" # Microsoft Clarity: heatmaps and session recordings
     baidu:
       site_id: ""
 
