@@ -1,6 +1,7 @@
 ---
 title: DIY Protein Vending Machine
 date: 2023-01-01
+featured: true
 summary: Designed and built a DIY protein supplement vending machine from scratch.
 image:
   preview_only: true
@@ -18,12 +19,12 @@ awards:
     issuer: Strange Ideas at SNU Entrepreneurship Center
     date: "2023"
 tags:
-  - Award
   - Prototyping
   - Robotics
   - Controls
   - Mechatronics
   - Hardware prototyping
+  - Award
 ---
 
 *Solving the hassle of supplements with customized dispensing — right where you train.*

@@ -1,6 +1,7 @@
 ---
 title: Bio-inspired anti-frost macrotexture for heat exchangers
 date: 2024-01-01
+featured: true
 summary: A macro-scale approach to passive anti-frosting inspired by natural systems.
 image:
   preview_only: true
@@ -15,10 +16,10 @@ awards:
     issuer: KSME-LG Future Home Technology Competition
     date: "2024"
 tags:
-  - Award
   - Heat transfer
   - Bio-inspired engineering
   - Fast prototyping
+  - Award
 ---
 
 *A macro-scale approach to passive anti-frosting inspired by natural systems.*

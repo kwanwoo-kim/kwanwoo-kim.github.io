@@ -4,6 +4,9 @@ title: ''
 summary: ''
 date: 2022-10-24
 type: landing
+# Browser-tab and search-result title for the homepage
+seo:
+  title: 'Kwanwoo Kim | Ph.D. Student, Carnegie Mellon University'
 
 sections:
   - block: resume-biography-3
@@ -29,6 +32,25 @@ sections:
       avatar:
         size: medium # Options: small (150px), medium (200px, default), large (320px), xl (400px), xxl (500px)
         shape: circle # Options: circle (default), square, rounded
+
+  # Featured projects grid: shows projects marked `featured: true` in their index.md.
+  - block: collection
+    id: projects
+    content:
+      title: '🛠️ Featured Projects'
+      text: ''
+      count: 6
+      filters:
+        folders:
+          - projects
+        featured_only: true
+      archive:
+        enable: true
+        text: 'See all projects →'
+        link: projects/
+    design:
+      view: article-grid
+      columns: '3'
 
   - block: collection
     id: papers
@@ -59,18 +81,6 @@ sections:
         *로봇신문 (Robot Newspaper)* (2025). [복잡한 제어 없이도 개미처럼 유기적으로 움직이는 입자 군집 개발](https://www.irobotnews.com/news/articleView.html?idxno=38547) (in Korean).
     design:
       columns: '1'
-
-  - block: collection
-    id: projects
-    content:
-      title: '🛠️ Projects'
-      text: ''
-      count: 0
-      filters:
-        folders:
-          - projects
-    design:
-      view: date-title-summary
 
   - block: contact-info
     id: contact
