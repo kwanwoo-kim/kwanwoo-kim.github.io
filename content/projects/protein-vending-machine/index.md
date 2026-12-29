@@ -2,7 +2,7 @@
 title: DIY Protein Vending Machine
 date: 2023-01-01
 featured: true
-summary: Designed and built a DIY protein supplement vending machine from scratch.
+summary: "Founded and led a team that took a custom supplement dispenser from CAD to a welded working prototype and raised about $20,000 in funding."
 image:
   preview_only: true
 links:
@@ -60,11 +60,11 @@ The motivation for developing a customized protein vending machine arises from t
 
 ## Gallery
 
-![Protein vending machine, slide 3](slide-3.png)
+![The problem and target users](slide-3.png "The problem: preparing, storing and dosing supplements is a daily hassle, and needs differ by user and workout goal.")
 
-![Protein vending machine, slide 1](slide-1.png)
+![How the machine works](slide-1.png "How it works: order on the screen and place a cup; supplements are dispensed automatically, disposable cups are sealed, and the drink is ready.")
 
-{{< clip src="slide-2.mp4" alt="Protein vending machine, slide 2" >}}
+{{< clip src="slide-2.mp4" alt="Design and build of the machine" caption="From CAD to prototype: exploded CAD models, frame fabrication, 3D-printed gears and assembly of the full machine." >}}
 
 ---
 

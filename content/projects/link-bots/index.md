@@ -2,7 +2,7 @@
 title: Collective behavior of Link-bots
 date: 2025-01-01
 featured: true
-summary: Investigating emergent functional dynamics in minimalist robotic collectives.
+summary: "Simple linked robots that navigate, transport objects and cooperate with no sensors or computation. Published in Science Advances (2025) and covered by Phys.org."
 image:
   preview_only: true
 links:
@@ -10,6 +10,9 @@ links:
     url: https://youtu.be/PVCyO-nFcHE
   - type: doi
     url: https://doi.org/10.1126/sciadv.adu8326
+  - url: /publications/link-bots/
+    label: Paper
+    icon: hero/document-text
 tags:
   - Soft robotics
   - Swarm robotics
@@ -64,11 +67,11 @@ The motivation for studying collective behavior is to emulate the remarkable eff
 
 ## Gallery
 
-![Schematic of a Link-bot](schematic.png)
+![Overview of the two link-bot projects](schematic.png "Research overview. Project 1 asks what a single link-bot can do around walls, gaps and objects; Project 2 asks how many link-bots interact, cluster and respond to stimuli.")
 
-{{< clip src="slide-1.mp4" alt="Animation of Link-bots moving" >}}
+{{< clip src="slide-1.mp4" alt="How a link-bot works" caption="Working mechanism. Active bots are joined by links; the link notch angle θ and spread angle α decide whether a link-bot translates, oscillates or stays put." >}}
 
-{{< clip src="slide-2.mp4" alt="Animation of Link-bots moving" >}}
+{{< clip src="slide-2.mp4" alt="Functions of a single link-bot" caption="What a single link-bot can do: navigate gaps, broken walls, narrow passages and curved surfaces; carry, push or bypass objects selectively; and interact with other components." >}}
 
 ---
 

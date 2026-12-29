@@ -31,6 +31,7 @@ cascade:
   - params:
       share: false
       profile: false
+      reading_time: false # no "1 min read" on pages or cards
 
 ############################
 ## ADVANCED

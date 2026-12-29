@@ -2,12 +2,15 @@
 title: Biofluids - MRV on Nasal Cavity
 date: 2023-01-01
 featured: true
-summary: Using the MRV technique to visualize flow in the nasal cavity before and after turbinoplasty.
+summary: "Measured airflow in 3D-printed nasal cavities with 4D MRI before and after turbinoplasty, showing surgery balanced left/right flow (2.3:1 → 1.1:1). Published in Physics of Fluids."
 image:
   preview_only: true
 links:
   - type: doi
     url: https://doi.org/10.1063/5.0169775
+  - url: /publications/nasal-cavity-flow/
+    label: Paper
+    icon: hero/document-text
 tags:
   - Flow visualization
   - Magnetic resonance velocimetry
@@ -51,13 +54,13 @@ The motivation for this study arises from the critical role of the nasal cavity 
 
 ## Gallery
 
-![MRV on nasal cavity, slide 2](slide-2.png)
+![MRV experimental setup](slide-2.png "Experimental setup. A 3D-printed nasal cavity sits in the MRI scanner at SNU Hospital, driven by an Arduino-controlled syringe pump that produces sinusoidal breathing flow.")
 
-{{< clip src="slide-3.mp4" alt="MRV on nasal cavity, slide 3" >}}
+{{< clip src="slide-3.mp4" alt="MRV flow visualization" caption="MRV flow visualization: velocity and cross-sectional area at each coronal plane, before and after turbinoplasty." >}}
 
-{{< clip src="slide-4.mp4" alt="MRV on nasal cavity, slide 4" >}}
+{{< clip src="slide-4.mp4" alt="Streamlines and left/right flow rates" caption="Streamlines and left/right flow rates. Surgery reduced the right-to-left flow imbalance from about 2.3 : 1 to 1.1 : 1." >}}
 
-![MRV on nasal cavity, slide 5](slide-5.png)
+![MRV compared with CFD](slide-5.png "Cross-sectional area and pressure drop along the airway, and MRV measurements compared with CFD (laminar, k-ε, k-ω and SST models) before and after surgery.")
 
 ---
 

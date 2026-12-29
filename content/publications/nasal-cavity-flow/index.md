@@ -28,6 +28,6 @@ hugoblox:
     doi: 10.1063/5.0169775
 
 
-projects: []
+projects: [nasal-cavity-mrv]
 slides: ""
 ---

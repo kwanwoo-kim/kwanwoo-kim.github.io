@@ -26,6 +26,6 @@ hugoblox:
     doi: 10.1126/sciadv.adu8326
 
 
-projects: []
+projects: [link-bots]
 slides: ""
 ---

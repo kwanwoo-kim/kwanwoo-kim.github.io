@@ -2,7 +2,7 @@
 title: Sequential morphing of soft bellows for wafer flattening
 date: 2025-01-01
 featured: true
-summary: A soft adaptive chuck to mitigate stress concentration in warped wafers.
+summary: "A soft chuck that flattens warped wafers from the center outward, cutting peak stress about 39× in simulation (2.3 → 0.059 GPa)."
 image:
   preview_only: true
 links:
@@ -52,11 +52,11 @@ Wafer warpage, a subtle bowing caused by thermal and material stresses during ma
 
 ## Gallery
 
-![Soft bellows wafer chuck, slide 2](slide-2.png)
+![Problem and concept of the soft adaptive chuck](slide-2.png "Problem and concept. Warped wafers crack when chucked all at once; our soft adaptive chuck combines bellows-suction cups with suction applied from the center outward, checked with a 1D plate test and FEA.")
 
-{{< clip src="slide-3.mp4" alt="Soft bellows wafer chuck, slide 3" >}}
+{{< clip src="slide-3.mp4" alt="Test setup and simulations" caption="Test setup and simulations: concave and convex warped plates flattened on the bellows-suction chuck (1/16 speed), and FEM comparing simultaneous with sequential suction." >}}
 
-{{< clip src="slide-4.mp4" alt="Soft bellows wafer chuck, slide 4" >}}
+{{< clip src="slide-4.mp4" alt="Simulation results" caption="Results: sequential suction cut the maximum stress from 2.3 GPa to 0.059 GPa (about 39× lower) for a 5 mm warp, and a parallel pneumatic flow path lets the chuck handle different wafer sizes." >}}
 
 ---
 
